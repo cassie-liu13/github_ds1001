@@ -2,7 +2,7 @@
 
 Welcome to a comprehensive Git and GitHub tutorial repository! This repository is designed to teach students the fundamentals of version control using Git and collaborative development using GitHub.
 
-## 🎯 Learning Objectives
+## 🎯 Learning Objectives!
 
 By the end of this tutorial, you will be able to:
 - Understand the basics of version control and why it's important
